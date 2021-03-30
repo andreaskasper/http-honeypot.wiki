@@ -6,7 +6,7 @@ Here is a list of common targets we found in recent attacks:
 | /.git/config      |         |                    |                                      |
 | /.htpasswd        | ✅      |                    |                                      |
 | /.ssh/id_rsa      | ✅      | SSH                | Getting a SSH-Key                    |
-| /admin/config.php |         |                    | Unsave Passwords stored in Config    |
+| /admin/config.php |         | FreePBX            | Unsave Passwords stored in Config    |
 | /HNAP1            |         | HNAP               | Home Network Administration Protocol |
 | /invoker/readonly |         |                    |                                      |
 | /jenkins/login    |         |                    |                                      |
