@@ -5,7 +5,7 @@ Here is a list of common targets we found in recent attacks:
 | /.env             | ✅      |                    |                                      |
 | /.git/config      |         |                    |                                      |
 | /.htpasswd        | ✅      |                    |                                      |
-| /.ssh/id_rsa      |         |                    |                                      |
+| /.ssh/id_rsa      | ✅      |                    |                                      |
 | /admin/config.php |         |                    | Unsave Passwords stored in Config    |
 | /HNAP1            |         | HNAP               | Home Network Administration Protocol |
 | /invoker/readonly |         |                    |                                      |
